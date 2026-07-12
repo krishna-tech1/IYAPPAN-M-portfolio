@@ -7,20 +7,40 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# Dependency directories
+node_modules/
+backend/node_modules/
+frontend/node_modules/
 
-# Editor directories and files
-.vscode/*
+# Builds and production outputs
+dist/
+dist-ssr/
+frontend/dist/
+.vercel/
+
+# Local env files (crucial to prevent pushing DB passwords)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+*.env
+
+# IDEs/Editors
+.vscode/
 !.vscode/extensions.json
-.idea
-.DS_Store
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+.DS_Store
 
-content.md
+# Temporary files
+temp/
+tmp/
+C/
+migrate_stats.js
