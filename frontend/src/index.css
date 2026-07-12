@@ -1489,6 +1489,7 @@ h1, h2, h3, h4 {
   }
   .hero-tags { justify-content: center; }
   .hero-actions { justify-content: center; }
+  .hero-scroll { display: none; } /* Hide mobile scroll indicator overlap */
   .about-grid { grid-template-columns: 1fr; }
   .about-image-side { display: none; }
   .expertise-grid { grid-template-columns: 1fr; }
